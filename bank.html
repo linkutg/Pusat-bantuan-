@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UOB - Lapor Bank Lain</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        uob: {
+                            blue: '#004488',
+                            darkblue: '#003366',
+                            red: '#ed1c24',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen font-sans m-0 p-0">
+    <!-- Header -->
+    <header class="bg-white shadow-sm px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <svg width="35" height="35" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 2V22M7 2V22M11 2V22M15 2V22M19 2V22" stroke="#ed1c24" stroke-width="2" stroke-linecap="square"/>
+            </svg>
+            <span class="text-[#004488] text-3xl font-bold">UOB</span>
+        </div>
+        <div class="flex items-center gap-6">
+            <button class="bg-uob-blue text-white px-8 py-4 text-xl font-medium flex items-center gap-2 rounded-sm">
+                Login <i class="fa fa-lock"></i>
+            </button>
+            <button class="text-3xl text-gray-800">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <div class="flex justify-center items-center px-4 py-12 min-h-[calc(100vh-100px)]">
+        <div class="bg-white rounded-3xl shadow-xl p-8 w-full max-w-[520px]">
+            <!-- Judul -->
+            <div class="text-center mb-8">
+                <h2 class="text-uob-blue text-xl md:text-2xl font-bold mb-2">PILIH PENYEDIA BANK ANDA</h2>
+                <p class="text-uob-blue text-lg mb-6">untuk membuat laporan</p>
+                <h3 class="text-gray-800 text-lg font-medium mb-2">Internet Banking</h3>
+                <p class="text-gray-500 text-sm mb-6">Abaikan jika tidak memiliki KlikBCA</p>
+            </div>
+
+            <!-- Pilihan BCA -->
+            <div class="flex flex-col gap-4 mb-8">
+                <button class="w-full border border-blue-300 text-uob-blue text-lg font-medium py-4 rounded-xl bg-white hover:bg-blue-50 transition-colors">
+                    KlikBCA
+                </button>
+                <button class="w-full border border-blue-300 text-uob-blue text-lg font-medium py-4 rounded-xl bg-white hover:bg-blue-50 transition-colors">
+                    KlikBCA Bisnis
+                </button>
+            </div>
+
+            <!-- Pilihan Bank Lainnya -->
+            <div class="mb-8">
+                <h3 class="text-uob-blue text-lg font-medium text-center mb-4">Pilihan Bank Lainnya</h3>
+                <select id="bankList" class="w-full border border-blue-300 text-gray-700 text-lg py-4 px-4 rounded-xl bg-white focus:outline-none focus:border-uob-blue transition-colors">
+                    <option value="">Pilih Nama Bank</option>
+                    <!-- Bank Pemerintah -->
+                    <optgroup label="Bank Pemerintah">
+                        <option value="bri">Bank Rakyat Indonesia (BRI)</option>
+                        <option value="mandiri">Bank Mandiri</option>
+                        <option value="bni">Bank Negara Indonesia (BNI)</option>
+                        <option value="btn">Bank Tabungan Negara (BTN)</option>
+                    </optgroup>
+                    <!-- Bank Swasta Nasional -->
+                    <optgroup label="Bank Swasta Nasional">
+                        <option value="bca">Bank Central Asia (BCA)</option>
+                        <option value="cimb">CIMB Niaga</option>
+                        <option value="danamon">Bank Danamon</option>
+                        <option value="permata">Bank Permata</option>
+                        <option value="panin">Bank Panin</option>
+                        <option value="ocbc">OCBC NISP</option>
+                        <option value="uob">United Overseas Bank (UOB)</option>
+                        <option value="bukopin">Bank Bukopin</option>
+                        <option value="mega">Bank Mega</option>
+                        <option value="mayapada">Bank Mayapada</option>
+                        <option value="bii">Bank Internasional Indonesia (Maybank)</option>
+                        <option value="hsbc">HSBC Indonesia</option>
+                        <option value="citibank">Citibank Indonesia</option>
+                        <option value="standard">Standard Chartered Bank</option>
+                        <option value="dbs">DBS Indonesia</option>
+                        <option value="antardaerah">Bank Antardaerah</option>
+                        <option value="artos">Bank Artos</option>
+                        <option value="bengkulu">Bank Bengkulu</option>
+                        <option value="bpd_diy">Bank BPD DIY</option>
+                        <option value="bpd_jabar">Bank BPD Jawa Barat & Banten</option>
+                        <option value="bpd_jateng">Bank BPD Jawa Tengah</option>
+                        <option value="bpd_jatim">Bank BPD Jawa Timur</option>
+                        <option value="bpd_kalsel">Bank BPD Kalimantan Selatan</option>
+                        <option value="bpd_kaltim">Bank BPD Kalimantan Timur</option>
+                        <option value="bpd_kepri">Bank BPD Kepulauan Riau</option>
+                        <option value="bpd_lampung">Bank BPD Lampung</option>
+                        <option value="bpd_malut">Bank BPD Maluku Utara</option>
+                        <option value="bpd_papua">Bank BPD Papua</option>
+                        <option value="bpd_riau">Bank BPD Riau</option>
+                        <option value="bpd_sulsel">Bank BPD Sulawesi Selatan</option>
+                        <option value="bpd_sulut">Bank BPD Sulawesi Utara</option>
+                        <option value="bpd_sumbar">Bank BPD Sumatera Barat</option>
+                        <option value="bpd_sumsel">Bank BPD Sumatera Selatan</option>
+                        <option value="bpd_sumut">Bank BPD Sumatera Utara</option>
+                        <option value="banten">Bank Banten</option>
+                        <option value="bjb">Bank Jawa Barat & Banten</option>
+                        <option value="maspion">Bank Maspion</option>
+                        <option value="mestika">Bank Mestika Dharma</option>
+                        <option value="mitraniaga">Bank Mitraniaga</option>
+                        <option value="nobu">Bank National Nobu</option>
+                        <option value="sbi">Bank SBI Indonesia</option>
+                        <option value="sinarmas">Bank Sinarmas</option>
+                        <option value="woori">Bank Woori Saudara</option>
+                    </optgroup>
+                    <!-- Bank Syariah -->
+                    <optgroup label="Bank Syariah">
+                        <option value="bri_syariah">Bank BRI Syariah</option>
+                        <option value="bnis">Bank BNI Syariah</option>
+                        <option value="mandiri_syariah">Bank Mandiri Syariah</option>
+                        <option value="bcas">Bank BCA Syariah</option>
+                        <option value="panin_syariah">Bank Panin Syariah</option>
+                        <option value="cimb_syariah">Bank CIMB Niaga Syariah</option>
+                        <option value="danamon_syariah">Bank Danamon Syariah</option>
+                        <option value="permata_syariah">Bank Permata Syariah</option>
+                        <option value="muamalat">Bank Muamalat Indonesia</option>
+                        <option value="mega_syariah">Bank Mega Syariah</option>
+                        <option value="btn_syariah">Bank BTN Syariah</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <!-- Tombol Lanjutkan -->
+            <button type="button" id="lanjutBtn" class="w-full bg-gradient-to-r from-uob-blue to-uob-darkblue text-white text-xl font-medium py-4 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                Lanjutkan
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Fungsi saat tombol lanjut ditekan
+        document.getElementById('lanjutBtn').addEventListener('click', function() {
+            const pilihanBank = document.getElementById('bankList').value;
+            if(!pilihanBank) {
+                alert("Silakan pilih nama bank terlebih dahulu!");
+                return;
+            }
+            // ✅ Berpindah ke halaman bank1.html setelah dipilih
+            window.location.href = "bank1.html";
+        });
+    </script>
+</body>
+</html>

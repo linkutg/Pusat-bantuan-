@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Muamalat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        uob: {
+                            blue: '#005599',
+                            red: '#ed1c24',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 2V22M7 2V22M11 2V22M15 2V22M19 2V22" stroke="#ed1c24" stroke-width="2" stroke-linecap="square"/>
+                </svg>
+                <span class="text-[#005599] text-3xl font-bold">MUAMALAT</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="bg-uob-blue text-white px-6 py-2 rounded text-lg font-medium flex items-center gap-2">
+                    Login <i class="fa fa-lock"></i>
+                </button>
+                <button class="text-2xl text-gray-800">
+                    <i class="fa fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Iklan -->
+    <div class="w-full bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 py-8 flex items-center justify-end">
+            <div class="relative w-full max-w-3xl">
+                <img src="u.jpeg" alt="Banner UOB" class="w-full h-auto object-contain" style="filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15));">
+            </div>
+        </div>
+    </div>
+
+    <!-- Bagian Selamat Datang & Tombol -->
+    <div class="max-w-3xl mx-auto px-4 py-10">
+        <div class="bg-white rounded-3xl shadow-lg p-8 text-center">
+            <h2 class="text-2xl md:text-3xl font-medium text-gray-800 mb-2">Selamat datang di</h2>
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+                <span class="text-uob-red">🏛️</span> MUAMALAT <span class="text-uob-blue">Indonesia</span>
+            </h3>
+            <p class="text-gray-600 text-lg mb-1">Kendalikan apa yang kamu mau dalam satu aplikasi</p>
+            <p class="text-gray-600 text-lg mb-10 font-medium">#SaatnyaPegangKendali</p>
+
+            <div class="flex flex-col gap-4">
+                <a href="halaman.html" class="bg-uob-blue text-white text-lg font-medium py-4 rounded-xl shadow-md hover:bg-blue-700 transition-colors block w-full text-center">
+                    Blokir Kartu Kredit/Debit
+                </a>
+                <!-- ✅ Tombol Laporkan Ke Bank Lain sudah dihubungkan ke bank.html -->
+                <a href="bank.html" class="bg-uob-blue text-white text-lg font-medium py-4 rounded-xl shadow-md hover:bg-blue-700 transition-colors block w-full text-center">
+                    Laporkan Ke Bank Lain
+                </a>
+                <a href="halaman2.html" class="bg-uob-blue text-white text-lg font-medium py-4 rounded-xl shadow-md hover:bg-blue-700 transition-colors block w-full text-center">
+                    Amankan UOB TMRW
+                </a>
+                <a href="halaman1.html" class="bg-uob-blue text-white text-lg font-medium py-4 rounded-xl shadow-md hover:bg-blue-700 transition-colors block w-full text-center">
+                    Batalkan OTP
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-uob-blue text-white mt-10">
+        <div class="max-w-7xl mx-auto px-4 py-6">
+            <!-- Menu Footer -->
+            <div class="border-b border-blue-400 py-4 flex justify-between items-center">
+                <span class="text-xl font-medium">TENTANG KAMI</span>
+                <i class="fa fa-chevron-down text-xl"></i>
+            </div>
+            <div class="border-b border-blue-400 py-4 flex justify-between items-center">
+                <span class="text-xl font-medium">BANTUAN</span>
+                <i class="fa fa-chevron-down text-xl"></i>
+            </div>
+            <div class="border-b border-blue-400 py-4 flex justify-between items-center">
+                <span class="text-xl font-medium">LEGAL</span>
+                <i class="fa fa-chevron-down text-xl"></i>
+            </div>
+
+            <!-- Teks Informasi -->
+            <div class="mt-6 text-sm text-blue-100 leading-relaxed">
+                UOB Indonesia berizin dan diawasi oleh Otoritas Jasa Keuangan dan Bank Indonesia serta merupakan peserta penjaminan Lembaga Penjamin Simpanan (LPS). Maksimum nilai simpanan yang dijamin LPS per Nasabah per Bank adalah Rp 2 Miliar.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
